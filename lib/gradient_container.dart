@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'styled_text.dart';
 
 const startAlignment = Alignment.topCenter;
 const endAlignment = Alignment.bottomCenter;
@@ -21,12 +20,12 @@ class GradientContainer extends StatelessWidget {
           end: endAlignment,
         ),
       ),
-            child: Center(
+      child: Center(
         child: Image.asset(
           'assets/images/dice-1.png',
           width: 300,
         ),
       ),
     );
-  } 
+  }
 }
