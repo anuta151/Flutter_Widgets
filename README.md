@@ -1,17 +1,25 @@
-# flutter_widgets_gilenko
+# Лабораторная работа №4-5
 
-A new Flutter project.
+**ФИО:** Гиленко Анна
+**Группа:** ИСП-241
 
-## Getting Started
+## Что изучено
+- Структура UI, виджеты, рефакторинг.
+- Создание собственных классов StatelessWidget и StatefulWidget.
+- Разделение кода на файлы.
+- Передача данных через параметры конструктора.
+- Работа с изображениями и пакетами.
 
-This project is a starting point for a Flutter application.
+## Скриншоты
+![Шаг 1](img/step1_Gilenko.png)
+![Шаг 2](img/step2_Gilenko.png)
+![Шаг 3](img/step3_Gilenko.png)
+![Шаг 4](img/step4_Gilenko.png)
+![Шаг 5](img/step5_Gilenko.png)
+![Шаг 6](img/step6_Gilenko.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Ответы на вопросы
+1. **Зачем выносить виджеты в отдельные файлы?** Чтобы код был чистым, понятным и его можно было переиспользовать в других частях приложения.
+2. **Что такое BuildContext?** Это объект, содержащий информацию о положении виджета в дереве виджетов.
+3. **Чем StatelessWidget отличается от StatefulWidget?** StatelessWidget не меняется после создания, а StatefulWidget может перерисовываться при изменении состояния (через setState).
+4. **Почему Random() создается на уровне файла?** Чтобы не создавать новый генератор случайных чисел при каждом нажатии кнопки. Это эффективнее.
